@@ -12,7 +12,9 @@
       "pages": [
         1,
         11
-      ]
+      ],
+      "translation_status": "draft_review_required",
+      "arabic_file": "general.ar.json"
     },
     {
       "code": "ARC",
@@ -30,7 +32,9 @@
         27
       ],
       "source_status": "published",
-      "translation_status": "pending"
+      "translation_status": "draft_review_required",
+      "arabic_file": "ATH.ar.json",
+      "standards_file": "ATH.standards.ar.json"
     },
     {
       "code": "BDM",
@@ -39,7 +43,8 @@
         36
       ],
       "source_status": "published",
-      "translation_status": "pending"
+      "translation_status": "draft_review_required",
+      "arabic_file": "BDM.ar.json"
     },
     {
       "code": "BOC",
@@ -48,7 +53,8 @@
         44
       ],
       "source_status": "published",
-      "translation_status": "pending"
+      "translation_status": "draft_review_required",
+      "arabic_file": "BOC.ar.json"
     },
     {
       "code": "CLB",
@@ -57,7 +63,8 @@
         48
       ],
       "source_status": "published",
-      "translation_status": "pending"
+      "translation_status": "draft_review_required",
+      "arabic_file": "CLB.ar.json"
     },
     {
       "code": "CYC",
@@ -66,7 +73,8 @@
         55
       ],
       "source_status": "published",
-      "translation_status": "pending"
+      "translation_status": "draft_review_required",
+      "arabic_file": "CYC.ar.json"
     },
     {
       "code": "EQU",
@@ -75,7 +83,8 @@
         62
       ],
       "source_status": "published",
-      "translation_status": "pending"
+      "translation_status": "draft_review_required",
+      "arabic_file": "EQU.ar.json"
     },
     {
       "code": "FBB",
@@ -84,7 +93,8 @@
         68
       ],
       "source_status": "published",
-      "translation_status": "pending"
+      "translation_status": "draft_review_required",
+      "arabic_file": "FBB.ar.json"
     },
     {
       "code": "GBL",
@@ -93,7 +103,8 @@
         73
       ],
       "source_status": "published",
-      "translation_status": "pending"
+      "translation_status": "draft_review_required",
+      "arabic_file": "GBL.ar.json"
     },
     {
       "code": "JUD",
