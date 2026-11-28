@@ -248,7 +248,9 @@
       "pages": [
         159,
         159
-      ]
+      ],
+      "arabic_file": "updates.ar.json",
+      "translation_status": "translated"
     }
   ]
 }
