@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://absily.github.io/road-to-la28/sitemap.xml
