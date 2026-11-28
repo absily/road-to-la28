@@ -1,0 +1,232 @@
+{
+  "source": {
+    "title": "Los Angeles 2028 Paralympic Games Qualification Regulations",
+    "version": "v1.13 (filename)",
+    "date": "2026-11-06",
+    "pages": 159,
+    "url": "https://www.paralympic.org/la-2028/qualification-regulations"
+  },
+  "chapters": [
+    {
+      "code": "GENERAL",
+      "pages": [
+        1,
+        11
+      ]
+    },
+    {
+      "code": "ARC",
+      "pages": [
+        12,
+        12
+      ],
+      "source_status": "forthcoming",
+      "translation_status": "pending"
+    },
+    {
+      "code": "ATH",
+      "pages": [
+        13,
+        27
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "BDM",
+      "pages": [
+        28,
+        36
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "BOC",
+      "pages": [
+        37,
+        44
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "CLB",
+      "pages": [
+        45,
+        48
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "CYC",
+      "pages": [
+        49,
+        55
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "EQU",
+      "pages": [
+        56,
+        62
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "FBB",
+      "pages": [
+        63,
+        68
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "GBL",
+      "pages": [
+        69,
+        73
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "JUD",
+      "pages": [
+        74,
+        78
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "PSP",
+      "pages": [
+        79,
+        83
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "PWL",
+      "pages": [
+        84,
+        88
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "ROW",
+      "pages": [
+        89,
+        89
+      ],
+      "source_status": "forthcoming",
+      "translation_status": "pending"
+    },
+    {
+      "code": "SHO",
+      "pages": [
+        90,
+        102
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "SWM",
+      "pages": [
+        103,
+        115
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "TKW",
+      "pages": [
+        116,
+        121
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "TRI",
+      "pages": [
+        122,
+        126
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "TTE",
+      "pages": [
+        127,
+        136
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "VBS",
+      "pages": [
+        137,
+        142
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "WBK",
+      "pages": [
+        143,
+        146
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "WFE",
+      "pages": [
+        147,
+        156
+      ],
+      "source_status": "published",
+      "translation_status": "pending"
+    },
+    {
+      "code": "WRU",
+      "pages": [
+        157,
+        157
+      ],
+      "source_status": "forthcoming",
+      "translation_status": "pending"
+    },
+    {
+      "code": "WTE",
+      "pages": [
+        158,
+        158
+      ],
+      "source_status": "forthcoming",
+      "translation_status": "pending"
+    },
+    {
+      "code": "UPDATES",
+      "pages": [
+        159,
+        159
+      ]
+    }
+  ]
+}
