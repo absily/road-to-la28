@@ -43,3 +43,6 @@ nav a{display:inline-flex;align-items:center;min-height:44px}.skip:focus{z-index
 
 /* Back to top */
 .back-to-top[hidden]{display:none!important}.back-to-top{position:fixed;inset-inline-start:20px;bottom:20px;z-index:3;width:52px;height:52px;min-height:52px;display:grid;place-items:center;padding:0;border:2px solid #fff;border-radius:50%;background:#07549b;color:#fff;box-shadow:0 4px 18px #001b4b55;cursor:pointer}.back-to-top:hover{background:#07356a}.back-to-top:focus-visible{outline:3px solid #ffdf00;outline-offset:3px}.high .back-to-top{background:#000;color:#ffdf00;border-color:#ffdf00}@media(max-width:600px){.back-to-top{inset-inline-start:12px;bottom:12px;width:48px;height:48px;min-height:48px}}@media print{.back-to-top{display:none!important}}
+
+/* Equal privacy choices */
+.privacy-actions #privacy-accept,.privacy-actions #privacy-dismiss{background:#07549b;color:#fff;border:1px solid #07549b;min-height:44px;font-weight:700}.high .privacy-actions #privacy-accept,.high .privacy-actions #privacy-dismiss{background:#fff;color:#000;border-color:#fff}.privacy-actions button:focus-visible{outline:3px solid #087b45;outline-offset:3px}
