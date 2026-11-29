@@ -48,3 +48,5 @@ nav a{display:inline-flex;align-items:center;min-height:44px}.skip:focus{z-index
 .privacy-actions #privacy-accept,.privacy-actions #privacy-dismiss{background:#07549b;color:#fff;border:1px solid #07549b;min-height:44px;font-weight:700}.high .privacy-actions #privacy-accept,.high .privacy-actions #privacy-dismiss{background:#fff;color:#000;border-color:#fff}.privacy-actions button:focus-visible{outline:3px solid #087b45;outline-offset:3px}
 
 .ad-slot{margin:20px auto;max-width:1100px;padding:0 12px}.ad-slot[hidden]{display:none!important}.site-ad{border:1px solid currentColor;border-radius:10px;padding:16px;margin:10px 0;text-align:center;overflow-wrap:anywhere}.site-ad>span{font-size:.8rem;opacity:.8}.site-ad img{max-width:100%;height:auto;display:block;margin:auto}.site-ad iframe{width:100%;border:0;display:block}.site-ad button{min-height:44px}
+
+.sport-image{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:7px;margin-bottom:8px}.sport-image-credit{font-size:.75rem;overflow-wrap:anywhere;margin-bottom:6px}
