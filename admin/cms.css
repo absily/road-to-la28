@@ -2,3 +2,5 @@
 #nav-search{min-width:0}#nav-count{font-size:.8rem;margin:0}#editor input[type=search]{max-width:520px}
 
 #navigation details{padding:8px;margin:0}#navigation details button{display:block;width:100%;margin:5px 0}#navigation details button[hidden]{display:none!important}.sport-tools{padding:12px;border:1px solid #d6e0eb;border-radius:10px;margin-bottom:14px}.sport-tools select{width:100%;max-width:520px}#editor details>summary{color:#07549b}#editor textarea{min-height:130px}
+
+#login-panel{max-width:680px;margin:30px auto;padding:28px}#login-panel #token{max-width:none}#session-panel{padding:8px 18px}#session-panel .actions{justify-content:space-between}#account{direction:ltr}#connection{overflow-wrap:anywhere}
