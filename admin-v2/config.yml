@@ -2,9 +2,10 @@
   "backend": {
     "name": "github",
     "repo": "absily/road-to-la28",
-    "branch": "main",
-    "base_url": "https://oauth-not-configured.invalid",
-    "auth_endpoint": "auth"
+    "branch": "cms-test",
+    "base_url": "https://la28-cms-auth.3bdusalam.workers.dev",
+    "auth_endpoint": "auth",
+    "auth_scope": "public_repo"
   },
   "media_folder": "assets/uploads",
   "public_folder": "/road-to-la28/assets/uploads",
@@ -15,7 +16,7 @@
   "collections": [
     {
       "name": "editorial",
-      "label": "المحتوى والتحديثات",
+      "label": "الأخبار والتأهل والروزنامة الإضافية",
       "delete": false,
       "editor": {
         "preview": false
@@ -148,7 +149,2257 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "sports",
+      "label": "الرياضات والروزنامة الرئيسية",
+      "delete": false,
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "sports",
+          "label": "الرياضات",
+          "file": "data/sports.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sports",
+              "label": "الرياضات",
+              "widget": "list",
+              "summary": "{{fields.name}} ({{fields.code}})",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "الاسم بالعربية",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "english",
+                  "label": "الاسم بالإنجليزية",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "code",
+                  "label": "رمز الرياضة",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "events",
+                  "label": "المسابقات",
+                  "widget": "structured_json",
+                  "required": false
+                },
+                {
+                  "name": "quota",
+                  "label": "الحصص",
+                  "widget": "structured_json",
+                  "required": false
+                },
+                {
+                  "name": "pages",
+                  "label": "صفحات المصدر",
+                  "widget": "structured_json",
+                  "required": false
+                },
+                {
+                  "name": "status",
+                  "label": "حالة اللوائح",
+                  "widget": "select",
+                  "required": false,
+                  "options": [
+                    "pending",
+                    "published"
+                  ]
+                },
+                {
+                  "name": "summary",
+                  "label": "الملخص",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "image",
+                  "label": "الصورة",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "image_alt",
+                  "label": "النص البديل للصورة",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "image_credit",
+                  "label": "حقوق الصورة",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
         },
+        {
+          "name": "dates",
+          "label": "المواعيد الرئيسية",
+          "file": "data/dates.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "dates",
+              "label": "المواعيد",
+              "widget": "list",
+              "summary": "{{fields.date}} — {{fields.title}}",
+              "fields": [
+                {
+                  "name": "date",
+                  "label": "التاريخ (YYYY-MM-DD)",
+                  "widget": "string",
+                  "pattern": [
+                    "^\\d{4}-\\d{2}-\\d{2}$",
+                    "أدخل التاريخ بصيغة YYYY-MM-DD"
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "العنوان",
+                  "widget": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "regulations",
+      "label": "اللوائح العربية",
+      "delete": false,
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "ATH_ar",
+          "label": "ألعاب القوى",
+          "file": "data/regulations/ATH.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "athlete_quota",
+              "label": "حصص الرياضيين",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "relay",
+              "label": "التتابع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "technical_standards_status",
+              "label": "حالة المعايير الفنية",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "ATH_standards_ar",
+          "label": "ألعاب القوى — معايير MES",
+          "file": "data/regulations/ATH.standards.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "standard",
+              "label": "standard",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "rows",
+              "label": "الصفوف",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "relay",
+              "label": "التتابع",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "BDM_ar",
+          "label": "الريشة الطائرة",
+          "file": "data/regulations/BDM.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "athlete_quota",
+              "label": "حصص الرياضيين",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "additional_entries",
+              "label": "additional entries",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "combination_table",
+              "label": "combination table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "minimum_entries_table",
+              "label": "minimum entries table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "BOC_ar",
+          "label": "البوتشيا",
+          "file": "data/regulations/BOC.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "athlete_quota",
+              "label": "حصص الرياضيين",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "team_table",
+              "label": "team table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "individual_table",
+              "label": "individual table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "note",
+              "label": "ملاحظات",
+              "widget": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "CLB_ar",
+          "label": "التسلق",
+          "file": "data/regulations/CLB.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "athlete_quota",
+              "label": "حصص الرياضيين",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "CYC_ar",
+          "label": "الدراجات",
+          "file": "data/regulations/CYC.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "regional_table",
+              "label": "regional table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "EQU_ar",
+          "label": "الفروسية",
+          "file": "data/regulations/EQU.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "note",
+              "label": "ملاحظات",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "FBB_ar",
+          "label": "كرة القدم للمكفوفين",
+          "file": "data/regulations/FBB.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "GBL_ar",
+          "label": "كرة الهدف",
+          "file": "data/regulations/GBL.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "JUD_ar",
+          "label": "الجودو",
+          "file": "data/regulations/JUD.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "note",
+              "label": "ملاحظات",
+              "widget": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "PSP_ar",
+          "label": "الكانوي والكاياك",
+          "file": "data/regulations/PSP.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "PWL_ar",
+          "label": "رفع الأثقال",
+          "file": "data/regulations/PWL.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "SHO_ar",
+          "label": "الرماية",
+          "file": "data/regulations/SHO.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "male_table",
+              "label": "male table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "female_table",
+              "label": "female table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "open_table",
+              "label": "open table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "SWM_ar",
+          "label": "السباحة",
+          "file": "data/regulations/SWM.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "relay_table",
+              "label": "relay table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "note",
+              "label": "ملاحظات",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "TKW_ar",
+          "label": "التايكوندو",
+          "file": "data/regulations/TKW.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "TRI_ar",
+          "label": "الترياثلون",
+          "file": "data/regulations/TRI.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "TTE_ar",
+          "label": "تنس الطاولة",
+          "file": "data/regulations/TTE.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "VBS_ar",
+          "label": "الكرة الطائرة جلوساً",
+          "file": "data/regulations/VBS.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "WBK_ar",
+          "label": "كرة السلة على الكراسي المتحركة",
+          "file": "data/regulations/WBK.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "WFE_ar",
+          "label": "المبارزة على الكراسي المتحركة",
+          "file": "data/regulations/WFE.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sport_code",
+              "label": "رمز الرياضة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "allocation",
+              "label": "توزيع الحصص",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "npc_quota",
+              "label": "حصص اللجان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "eligibility",
+              "label": "الأهلية",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "maximum_entries",
+              "label": "الحد الأقصى للمشاركة",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "events_table",
+              "label": "events table",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "qualification_methods",
+              "label": "طرق التأهل",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "timeline",
+              "label": "الجدول الزمني",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "confirmation",
+              "label": "التأكيد",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "reallocation",
+              "label": "إعادة التوزيع",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "federation",
+              "label": "الاتحاد",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "note",
+              "label": "ملاحظات",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "general_ar",
+          "label": "اللوائح العامة",
+          "file": "data/regulations/general.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "translation_status",
+              "label": "حالة الترجمة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "sections",
+              "label": "الأقسام",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "index",
+          "label": "فهرس اللوائح",
+          "file": "data/regulations/index.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "source",
+              "label": "المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "chapters",
+              "label": "الفصول",
+              "widget": "structured_json",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "updates_ar",
+          "label": "سجل التحديثات",
+          "file": "data/regulations/updates.ar.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "العنوان",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "source_version",
+              "label": "إصدار المصدر",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "language",
+              "label": "اللغة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "table",
+              "label": "جدول",
+              "widget": "structured_json",
+              "required": false
+            },
+            {
+              "name": "note",
+              "label": "ملاحظات",
+              "widget": "text",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ads",
+      "label": "الإعلانات والصور",
+      "delete": false,
+      "editor": {
+        "preview": false
+      },
+      "files": [
         {
           "name": "ads",
           "label": "الإعلانات",
@@ -230,6 +2481,15 @@
                   "name": "html",
                   "label": "كود التضمين",
                   "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "height",
+                  "label": "ارتفاع التضمين (بيكسل)",
+                  "widget": "number",
+                  "value_type": "int",
+                  "min": 80,
+                  "max": 1200,
                   "required": false
                 }
               ]
