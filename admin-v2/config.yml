@@ -15,6 +15,2303 @@
   "publish_mode": "editorial_workflow",
   "collections": [
     {
+      "name": "pages",
+      "label": "الصفحات والمحتوى الثابت",
+      "delete": false,
+      "editor": {
+        "preview": true
+      },
+      "files": [
+        {
+          "name": "home",
+          "label": "الصفحة الرئيسية والغلاف",
+          "file": "data/cms-home.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "hero_kicker",
+              "label": "العبارة الإنجليزية",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "hero_title_place",
+              "label": "عنوان الغلاف (المدينة)",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "description",
+              "label": "وصف الغلاف",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "countdown_title",
+              "label": "عنوان العد التنازلي",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "sports_intro",
+              "label": "مقدمة الرياضات",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "arab_intro",
+              "label": "مقدمة التأهل العربي",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "update_reference",
+              "label": "مرجع التحديثات",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "update_nov",
+              "label": "تحديث نوفمبر",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "update_oct",
+              "label": "تحديث أكتوبر",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "independent_note",
+              "label": "التنبيه المرجعي",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "rule_participation",
+              "label": "شروط المشاركة (الملخص)",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "rule_pathways",
+              "label": "مسارات التأهل (الملخص)",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "rule_invites",
+              "label": "بطاقات الدعوة (الملخص)",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "sports_heading",
+              "label": "دليل الرياضات – العنوان",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "rules_heading",
+              "label": "اللوائح العامة – العنوان",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "calendar_heading",
+              "label": "الروزنامة – العنوان",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "arab_heading",
+              "label": "التأهل العربي – العنوان",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "updates_heading",
+              "label": "التحديثات – العنوان",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "hero_image",
+              "label": "خلفية الغلاف",
+              "widget": "image",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "founder",
+          "label": "صاحب المبادرة",
+          "file": "data/cms-founder.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "عنوان الصفحة",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "name",
+              "label": "الاسم",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english_name",
+              "label": "الاسم الإنجليزي",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "bio",
+              "label": "التعريف",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "caption",
+              "label": "تعليق الصورة",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "photo",
+              "label": "الصورة الشخصية",
+              "widget": "image",
+              "required": true
+            },
+            {
+              "name": "photo_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_1",
+              "label": "عنوان 1",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_2",
+              "label": "فقرة 2",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_3",
+              "label": "عنوان 3",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_4",
+              "label": "فقرة 4",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_5",
+              "label": "فقرة 5",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_6",
+              "label": "عنوان 6",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_7",
+              "label": "فقرة 7",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_8",
+              "label": "فقرة 8",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_9",
+              "label": "عنوان 9",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_10",
+              "label": "فقرة 10",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_11",
+              "label": "فقرة 11",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_12",
+              "label": "عنوان 12",
+              "widget": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "privacy",
+          "label": "سياسة الخصوصية",
+          "file": "data/cms-privacy.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "عنوان 1",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_2",
+              "label": "فقرة 2",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_3",
+              "label": "عنوان 3",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_4",
+              "label": "فقرة 4",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_5",
+              "label": "عنوان 5",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_6",
+              "label": "فقرة 6",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_7",
+              "label": "عنوان 7",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_8",
+              "label": "فقرة 8",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_9",
+              "label": "عنوان 9",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_10",
+              "label": "فقرة 10",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_11",
+              "label": "فقرة 11",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_12",
+              "label": "عنوان 12",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_13",
+              "label": "فقرة 13",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_14",
+              "label": "عنوان 14",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_15",
+              "label": "فقرة 15",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_16",
+              "label": "عنوان 16",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "section_17",
+              "label": "فقرة 17",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "section_18",
+              "label": "عنوان 18",
+              "widget": "string",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "label": "إعدادات الهوية والتواصل",
+      "delete": false,
+      "editor": {
+        "preview": true
+      },
+      "files": [
+        {
+          "name": "identity",
+          "label": "الهوية والتذييل والتواصل",
+          "file": "data/cms-settings.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "brand",
+              "label": "اسم العلامة",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "footer_description",
+              "label": "وصف المبادرة",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "footer_contact_text",
+              "label": "نص التواصل",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "footer_independent",
+              "label": "تنبيه الاستقلالية",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "email",
+              "label": "البريد الإلكتروني",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "footer_logo",
+              "label": "شعار التذييل",
+              "widget": "image",
+              "required": true
+            },
+            {
+              "name": "header_logo",
+              "label": "شعار الرأس",
+              "widget": "image",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sports",
+      "label": "الرياضات الـ23",
+      "delete": false,
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "arc",
+          "label": "القوس والسهم",
+          "file": "data/sports/ARC.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "ARC"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "ath",
+          "label": "ألعاب القوى",
+          "file": "data/sports/ATH.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "ATH"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "bdm",
+          "label": "الريشة الطائرة",
+          "file": "data/sports/BDM.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "BDM"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "boc",
+          "label": "البوتشيا",
+          "file": "data/sports/BOC.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "BOC"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "clb",
+          "label": "التسلق",
+          "file": "data/sports/CLB.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "CLB"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "cyc",
+          "label": "الدراجات",
+          "file": "data/sports/CYC.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "CYC"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "equ",
+          "label": "الفروسية",
+          "file": "data/sports/EQU.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "EQU"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "fbb",
+          "label": "كرة القدم للمكفوفين",
+          "file": "data/sports/FBB.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "FBB"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "gbl",
+          "label": "كرة الهدف",
+          "file": "data/sports/GBL.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "GBL"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "jud",
+          "label": "الجودو",
+          "file": "data/sports/JUD.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "JUD"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "psp",
+          "label": "الكانوي والكاياك",
+          "file": "data/sports/PSP.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "PSP"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "pwl",
+          "label": "رفع الأثقال",
+          "file": "data/sports/PWL.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "PWL"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "row",
+          "label": "التجديف",
+          "file": "data/sports/ROW.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "ROW"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "sho",
+          "label": "الرماية",
+          "file": "data/sports/SHO.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "SHO"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "swm",
+          "label": "السباحة",
+          "file": "data/sports/SWM.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "SWM"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "tkw",
+          "label": "التايكوندو",
+          "file": "data/sports/TKW.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "TKW"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "tri",
+          "label": "الترياثلون",
+          "file": "data/sports/TRI.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "TRI"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "tte",
+          "label": "تنس الطاولة",
+          "file": "data/sports/TTE.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "TTE"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "vbs",
+          "label": "الكرة الطائرة جلوساً",
+          "file": "data/sports/VBS.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "VBS"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "wbk",
+          "label": "كرة السلة على الكراسي المتحركة",
+          "file": "data/sports/WBK.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "WBK"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "wfe",
+          "label": "المبارزة على الكراسي المتحركة",
+          "file": "data/sports/WFE.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "WFE"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "wru",
+          "label": "الرجبي على الكراسي المتحركة",
+          "file": "data/sports/WRU.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "WRU"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "wte",
+          "label": "التنس على الكراسي المتحركة",
+          "file": "data/sports/WTE.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم بالعربية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "english",
+              "label": "الاسم بالإنجليزية",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "code",
+              "label": "رمز الرياضة",
+              "widget": "hidden",
+              "required": true,
+              "default": "WTE"
+            },
+            {
+              "name": "events",
+              "label": "المسابقات",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "quota",
+              "label": "الحصص",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "pages",
+              "label": "صفحات المصدر",
+              "widget": "structured_json",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "حالة اللوائح",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "pending",
+                "published"
+              ]
+            },
+            {
+              "name": "summary",
+              "label": "الملخص",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "image",
+              "label": "الصورة",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "image_alt",
+              "label": "النص البديل للصورة",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "image_credit",
+              "label": "حقوق الصورة",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "calendar",
+      "label": "الروزنامة الرئيسية",
+      "delete": false,
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "dates",
+          "label": "المواعيد الرئيسية",
+          "file": "data/dates.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "dates",
+              "label": "المواعيد",
+              "widget": "list",
+              "summary": "{{fields.date}} — {{fields.title}}",
+              "fields": [
+                {
+                  "name": "date",
+                  "label": "التاريخ (YYYY-MM-DD)",
+                  "widget": "string",
+                  "pattern": [
+                    "^\\d{4}-\\d{2}-\\d{2}$",
+                    "أدخل التاريخ بصيغة YYYY-MM-DD"
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "العنوان",
+                  "widget": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "editorial",
       "label": "الأخبار والتأهل والروزنامة الإضافية",
       "delete": false,
@@ -145,132 +2442,6 @@
                   "label": "رابط المصدر",
                   "widget": "string",
                   "required": false
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "sports",
-      "label": "الرياضات والروزنامة الرئيسية",
-      "delete": false,
-      "editor": {
-        "preview": false
-      },
-      "files": [
-        {
-          "name": "sports",
-          "label": "الرياضات",
-          "file": "data/sports.json",
-          "format": "json",
-          "fields": [
-            {
-              "name": "sports",
-              "label": "الرياضات",
-              "widget": "list",
-              "summary": "{{fields.name}} ({{fields.code}})",
-              "fields": [
-                {
-                  "name": "name",
-                  "label": "الاسم بالعربية",
-                  "widget": "string",
-                  "required": false
-                },
-                {
-                  "name": "english",
-                  "label": "الاسم بالإنجليزية",
-                  "widget": "string",
-                  "required": false
-                },
-                {
-                  "name": "code",
-                  "label": "رمز الرياضة",
-                  "widget": "string",
-                  "required": false
-                },
-                {
-                  "name": "events",
-                  "label": "المسابقات",
-                  "widget": "structured_json",
-                  "required": false
-                },
-                {
-                  "name": "quota",
-                  "label": "الحصص",
-                  "widget": "structured_json",
-                  "required": false
-                },
-                {
-                  "name": "pages",
-                  "label": "صفحات المصدر",
-                  "widget": "structured_json",
-                  "required": false
-                },
-                {
-                  "name": "status",
-                  "label": "حالة اللوائح",
-                  "widget": "select",
-                  "required": false,
-                  "options": [
-                    "pending",
-                    "published"
-                  ]
-                },
-                {
-                  "name": "summary",
-                  "label": "الملخص",
-                  "widget": "text",
-                  "required": false
-                },
-                {
-                  "name": "image",
-                  "label": "الصورة",
-                  "widget": "image",
-                  "required": false
-                },
-                {
-                  "name": "image_alt",
-                  "label": "النص البديل للصورة",
-                  "widget": "string",
-                  "required": false
-                },
-                {
-                  "name": "image_credit",
-                  "label": "حقوق الصورة",
-                  "widget": "string",
-                  "required": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "dates",
-          "label": "المواعيد الرئيسية",
-          "file": "data/dates.json",
-          "format": "json",
-          "fields": [
-            {
-              "name": "dates",
-              "label": "المواعيد",
-              "widget": "list",
-              "summary": "{{fields.date}} — {{fields.title}}",
-              "fields": [
-                {
-                  "name": "date",
-                  "label": "التاريخ (YYYY-MM-DD)",
-                  "widget": "string",
-                  "pattern": [
-                    "^\\d{4}-\\d{2}-\\d{2}$",
-                    "أدخل التاريخ بصيغة YYYY-MM-DD"
-                  ]
-                },
-                {
-                  "name": "title",
-                  "label": "العنوان",
-                  "widget": "text"
                 }
               ]
             }
