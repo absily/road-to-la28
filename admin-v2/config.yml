@@ -1,0 +1,242 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "absily/road-to-la28",
+    "branch": "main",
+    "base_url": "https://oauth-not-configured.invalid",
+    "auth_endpoint": "auth"
+  },
+  "media_folder": "assets/uploads",
+  "public_folder": "/road-to-la28/assets/uploads",
+  "locale": "ar",
+  "site_url": "https://absily.github.io/road-to-la28/",
+  "display_url": "https://absily.github.io/road-to-la28/",
+  "publish_mode": "editorial_workflow",
+  "collections": [
+    {
+      "name": "editorial",
+      "label": "المحتوى والتحديثات",
+      "delete": false,
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "public_content",
+          "label": "الأخبار والتأهل والروزنامة الإضافية",
+          "file": "data/public-content.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "news",
+              "label": "الأخبار",
+              "widget": "list",
+              "required": false,
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "المعرف",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "date",
+                  "label": "التاريخ (YYYY-MM-DD)",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "title",
+                  "label": "العنوان",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "source",
+                  "label": "رابط المصدر",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "calendar",
+              "label": "مواعيد إضافية",
+              "widget": "list",
+              "required": false,
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "المعرف",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "date",
+                  "label": "التاريخ (YYYY-MM-DD)",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "title",
+                  "label": "العنوان",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "source",
+                  "label": "رابط المصدر",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "qualifiers",
+              "label": "التأهل العربي",
+              "widget": "list",
+              "required": false,
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "المعرف",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "country",
+                  "label": "الدولة",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "athlete",
+                  "label": "الرياضي أو الفريق",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "sport",
+                  "label": "الرياضة",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "classification",
+                  "label": "التصنيف",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "status",
+                  "label": "الحالة",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "date",
+                  "label": "التاريخ (YYYY-MM-DD)",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "source",
+                  "label": "رابط المصدر",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ads",
+          "label": "الإعلانات",
+          "file": "data/ads.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "ads",
+              "label": "الإعلانات",
+              "widget": "list",
+              "required": false,
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "المعرف",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "enabled",
+                  "label": "نشط",
+                  "widget": "boolean",
+                  "required": false,
+                  "default": false
+                },
+                {
+                  "name": "placement",
+                  "label": "الموضع",
+                  "widget": "select",
+                  "required": false,
+                  "options": [
+                    "top",
+                    "middle",
+                    "bottom"
+                  ]
+                },
+                {
+                  "name": "type",
+                  "label": "النوع",
+                  "widget": "select",
+                  "required": false,
+                  "options": [
+                    "text",
+                    "image",
+                    "html"
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "العنوان",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "text",
+                  "label": "النص",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "link",
+                  "label": "الرابط",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "image",
+                  "label": "الصورة",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "alt",
+                  "label": "النص البديل",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "html",
+                  "label": "كود التضمين",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
