@@ -1,0 +1,24 @@
+{
+  "name": "المبارزة على الكراسي المتحركة",
+  "english": "Wheelchair Fencing",
+  "code": "WFE",
+  "events": [
+    7,
+    7,
+    2
+  ],
+  "quota": [
+    48,
+    48,
+    0
+  ],
+  "pages": [
+    147,
+    156
+  ],
+  "status": "published",
+  "summary": "تتوفر مسودة عربية للوائح التأهل؛ افتح قسم اللوائح العربية التفصيلية.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}

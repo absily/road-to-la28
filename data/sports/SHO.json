@@ -1,0 +1,24 @@
+{
+  "name": "الرماية",
+  "english": "Shooting Para Sport",
+  "code": "SHO",
+  "events": [
+    3,
+    3,
+    7
+  ],
+  "quota": [
+    75,
+    60,
+    15
+  ],
+  "pages": [
+    90,
+    102
+  ],
+  "status": "published",
+  "summary": "تتوفر مسودة عربية للوائح التأهل؛ افتح قسم اللوائح العربية التفصيلية.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}

@@ -1,0 +1,24 @@
+{
+  "name": "الدراجات",
+  "english": "Para Cycling",
+  "code": "CYC",
+  "events": [
+    28,
+    21,
+    2
+  ],
+  "quota": [
+    140,
+    80,
+    0
+  ],
+  "pages": [
+    49,
+    55
+  ],
+  "status": "published",
+  "summary": "تتوفر مسودة عربية للوائح التأهل؛ افتح قسم اللوائح العربية التفصيلية.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}

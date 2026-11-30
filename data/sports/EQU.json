@@ -1,0 +1,24 @@
+{
+  "name": "الفروسية",
+  "english": "Para Equestrian",
+  "code": "EQU",
+  "events": [
+    0,
+    0,
+    11
+  ],
+  "quota": [
+    0,
+    0,
+    78
+  ],
+  "pages": [
+    56,
+    62
+  ],
+  "status": "published",
+  "summary": "تتوفر مسودة عربية للوائح التأهل؛ افتح قسم اللوائح العربية التفصيلية.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}

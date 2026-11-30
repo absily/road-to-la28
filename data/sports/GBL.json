@@ -1,0 +1,24 @@
+{
+  "name": "كرة الهدف",
+  "english": "Goalball",
+  "code": "GBL",
+  "events": [
+    1,
+    1,
+    0
+  ],
+  "quota": [
+    48,
+    48,
+    0
+  ],
+  "pages": [
+    69,
+    73
+  ],
+  "status": "published",
+  "summary": "تتوفر مسودة عربية للوائح التأهل؛ افتح قسم اللوائح العربية التفصيلية.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}

@@ -1,0 +1,24 @@
+{
+  "name": "التجديف",
+  "english": "Para Rowing",
+  "code": "ROW",
+  "events": [
+    1,
+    1,
+    3
+  ],
+  "quota": [
+    52,
+    52,
+    0
+  ],
+  "pages": [
+    89,
+    89
+  ],
+  "status": "pending",
+  "summary": "فردي المجدافين PR1M1x وPR1W1x، وزوجي مختلط PR2Mix2x وPR3Mix2x، ورباعي مختلط بموجّه PR3Mix4+. الحصة لا تشمل موجهي القوارب؛ موجّه واحد لكل رباعي متأهل، من أي جنس.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}

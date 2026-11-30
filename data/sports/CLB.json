@@ -1,0 +1,24 @@
+{
+  "name": "التسلق",
+  "english": "Para Climbing",
+  "code": "CLB",
+  "events": [
+    4,
+    4,
+    0
+  ],
+  "quota": [
+    40,
+    40,
+    0
+  ],
+  "pages": [
+    45,
+    48
+  ],
+  "status": "published",
+  "summary": "تتوفر مسودة عربية للوائح التأهل؛ افتح قسم اللوائح العربية التفصيلية.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}

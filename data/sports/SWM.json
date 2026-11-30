@@ -1,0 +1,24 @@
+{
+  "name": "السباحة",
+  "english": "Para Swimming",
+  "code": "SWM",
+  "events": [
+    71,
+    64,
+    7
+  ],
+  "quota": [
+    325,
+    280,
+    0
+  ],
+  "pages": [
+    103,
+    115
+  ],
+  "status": "published",
+  "summary": "تتوفر مسودة عربية للوائح التأهل؛ افتح قسم اللوائح العربية التفصيلية.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}

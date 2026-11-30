@@ -1,0 +1,24 @@
+{
+  "name": "تنس الطاولة",
+  "english": "Para Table Tennis",
+  "code": "TTE",
+  "events": [
+    15,
+    15,
+    2
+  ],
+  "quota": [
+    140,
+    140,
+    0
+  ],
+  "pages": [
+    127,
+    136
+  ],
+  "status": "published",
+  "summary": "تتوفر مسودة عربية للوائح التأهل؛ افتح قسم اللوائح العربية التفصيلية.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}

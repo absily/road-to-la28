@@ -1,0 +1,24 @@
+{
+  "name": "رفع الأثقال",
+  "english": "Para Powerlifting",
+  "code": "PWL",
+  "events": [
+    10,
+    10,
+    0
+  ],
+  "quota": [
+    90,
+    90,
+    0
+  ],
+  "pages": [
+    84,
+    88
+  ],
+  "status": "published",
+  "summary": "تتوفر مسودة عربية للوائح التأهل؛ افتح قسم اللوائح العربية التفصيلية.",
+  "image": "",
+  "image_alt": "",
+  "image_credit": ""
+}
