@@ -2,9 +2,10 @@
   "backend": {
     "name": "github",
     "repo": "absily/road-to-la28",
-    "branch": "main",
-    "base_url": "https://oauth-not-configured.invalid",
-    "auth_endpoint": "auth"
+    "branch": "cms-test",
+    "base_url": "https://la28-cms-auth.3bdusalam.workers.dev",
+    "auth_endpoint": "auth",
+    "auth_scope": "public_repo"
   },
   "media_folder": "assets/uploads",
   "public_folder": "/road-to-la28/assets/uploads",
