@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "reviewed": "2026-12-05",
   "coverage": "partial",
   "source": "https://www.paralympic.org/paralympic-games-results",
@@ -140,6 +140,523 @@
       "source": "https://www.paralympic.org/athletes/mohamed-alsanousi-abidar",
       "type": "صيفية",
       "region": "أفريقيا"
+    },
+    {
+      "name": "حمزة الهمالي",
+      "en": "Hamza G Elhmali",
+      "country": "ليبيا",
+      "code": "LBA",
+      "edition": "لندن 2012",
+      "year": 2012,
+      "sport": "ألعاب القوى",
+      "event": "رمي الصولجان F31/32/51",
+      "stage": "الترتيب النهائي",
+      "rank": 10,
+      "medal": "",
+      "date": null,
+      "source": "https://www.paralympic.org/rio-2016/libya",
+      "type": "صيفية",
+      "region": "أفريقيا"
+    },
+    {
+      "name": "عبد الرازق بعابا",
+      "en": "Abdelrazik Baaba",
+      "country": "ليبيا",
+      "code": "LBA",
+      "edition": "لندن 2012",
+      "year": 2012,
+      "sport": "رفع الأثقال",
+      "event": "الرجال حتى 82.5 كغ",
+      "stage": "الترتيب النهائي",
+      "rank": 12,
+      "medal": "",
+      "date": null,
+      "source": "https://www.paralympic.org/rio-2016/libya",
+      "type": "صيفية",
+      "region": "أفريقيا"
     }
+  ],
+  "medals": [
+    {
+      "edition": "باريس 2024",
+      "country": "الصين",
+      "code": "CHN",
+      "rank": 1,
+      "g": 94,
+      "s": 76,
+      "b": 51,
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+    },
+    {
+      "edition": "باريس 2024",
+      "country": "بريطانيا",
+      "code": "GBR",
+      "rank": 2,
+      "g": 49,
+      "s": 44,
+      "b": 31,
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+    },
+    {
+      "edition": "باريس 2024",
+      "country": "الولايات المتحدة",
+      "code": "USA",
+      "rank": 3,
+      "g": 36,
+      "s": 42,
+      "b": 27,
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+    },
+    {
+      "edition": "باريس 2024",
+      "country": "تونس",
+      "code": "TUN",
+      "rank": 28,
+      "g": 5,
+      "s": 3,
+      "b": 3,
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+    },
+    {
+      "edition": "باريس 2024",
+      "country": "المغرب",
+      "code": "MAR",
+      "rank": 32,
+      "g": 3,
+      "s": 6,
+      "b": 6,
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+    },
+    {
+      "edition": "باريس 2024",
+      "country": "مصر",
+      "code": "EGY",
+      "rank": 42,
+      "g": 2,
+      "s": 2,
+      "b": 3,
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+    },
+    {
+      "edition": "باريس 2024",
+      "country": "العراق",
+      "code": "IRQ",
+      "rank": 56,
+      "g": 1,
+      "s": 1,
+      "b": 3,
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+    },
+    {
+      "edition": "باريس 2024",
+      "country": "الكويت",
+      "code": "KUW",
+      "rank": 59,
+      "g": 1,
+      "s": 0,
+      "b": 1,
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+    },
+    {
+      "edition": "باريس 2024",
+      "country": "السعودية",
+      "code": "KSA",
+      "rank": 60,
+      "g": 1,
+      "s": 0,
+      "b": 0,
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "الصين",
+      "code": "CHN",
+      "rank": 1,
+      "g": 107,
+      "s": 81,
+      "b": 51,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "بريطانيا",
+      "code": "GBR",
+      "rank": 2,
+      "g": 64,
+      "s": 39,
+      "b": 44,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "أوكرانيا",
+      "code": "UKR",
+      "rank": 3,
+      "g": 41,
+      "s": 37,
+      "b": 39,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "الولايات المتحدة",
+      "code": "USA",
+      "rank": 4,
+      "g": 40,
+      "s": 44,
+      "b": 31,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "تونس",
+      "code": "TUN",
+      "rank": 21,
+      "g": 7,
+      "s": 6,
+      "b": 6,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "الإمارات",
+      "code": "UAE",
+      "rank": 37,
+      "g": 2,
+      "s": 4,
+      "b": 1,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "العراق",
+      "code": "IRQ",
+      "rank": 38,
+      "g": 2,
+      "s": 3,
+      "b": 0,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "البحرين",
+      "code": "BRN",
+      "rank": 55,
+      "g": 1,
+      "s": 0,
+      "b": 0,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "الكويت",
+      "code": "KUW",
+      "rank": 55,
+      "g": 1,
+      "s": 0,
+      "b": 0,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "الأردن",
+      "code": "JOR",
+      "rank": 58,
+      "g": 0,
+      "s": 2,
+      "b": 1,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "ريو 2016",
+      "country": "قطر",
+      "code": "QAT",
+      "rank": 59,
+      "g": 0,
+      "s": 2,
+      "b": 0,
+      "source": "https://www.paralympic.org/rio-2016/results/medalstandings"
+    },
+    {
+      "edition": "لندن 2012",
+      "country": "الصين",
+      "code": "CHN",
+      "rank": 1,
+      "g": 95,
+      "s": 71,
+      "b": 65,
+      "source": "https://www.paralympic.org/london-2012/results/medalstandings"
+    },
+    {
+      "edition": "لندن 2012",
+      "country": "روسيا",
+      "code": "RUS",
+      "rank": 2,
+      "g": 36,
+      "s": 38,
+      "b": 28,
+      "source": "https://www.paralympic.org/london-2012/results/medalstandings"
+    },
+    {
+      "edition": "لندن 2012",
+      "country": "بريطانيا",
+      "code": "GBR",
+      "rank": 3,
+      "g": 34,
+      "s": 43,
+      "b": 43,
+      "source": "https://www.paralympic.org/london-2012/results/medalstandings"
+    },
+    {
+      "edition": "لندن 2012",
+      "country": "الولايات المتحدة",
+      "code": "USA",
+      "rank": 6,
+      "g": 31,
+      "s": 29,
+      "b": 38,
+      "source": "https://www.paralympic.org/london-2012/results/medalstandings"
+    },
+    {
+      "edition": "لندن 2012",
+      "country": "تونس",
+      "code": "TUN",
+      "rank": 14,
+      "g": 9,
+      "s": 5,
+      "b": 5,
+      "source": "https://www.paralympic.org/london-2012/results/medalstandings"
+    },
+    {
+      "edition": "لندن 2012",
+      "country": "المغرب",
+      "code": "MAR",
+      "rank": 37,
+      "g": 3,
+      "s": 0,
+      "b": 3,
+      "source": "https://www.paralympic.org/london-2012/results/medalstandings"
+    },
+    {
+      "edition": "لندن 2012",
+      "country": "الإمارات",
+      "code": "UAE",
+      "rank": 46,
+      "g": 1,
+      "s": 1,
+      "b": 1,
+      "source": "https://www.paralympic.org/london-2012/results/medalstandings"
+    },
+    {
+      "edition": "لندن 2012",
+      "country": "العراق",
+      "code": "IRQ",
+      "rank": 52,
+      "g": 0,
+      "s": 2,
+      "b": 1,
+      "source": "https://www.paralympic.org/london-2012/results/medalstandings"
+    },
+    {
+      "edition": "لندن 2012",
+      "country": "السعودية",
+      "code": "KSA",
+      "rank": 57,
+      "g": 0,
+      "s": 1,
+      "b": 0,
+      "source": "https://www.paralympic.org/london-2012/results/medalstandings"
+    },
+    {
+      "edition": "سيدني 2000",
+      "country": "ليبيا",
+      "code": "LBA",
+      "rank": null,
+      "g": 0,
+      "s": 0,
+      "b": 1,
+      "source": "https://www.paralympic.org/rio-2016/libya"
+    }
+  ],
+  "editions": [
+    {
+      "name": "روما 1960",
+      "type": "صيفية",
+      "year": 1960
+    },
+    {
+      "name": "طوكيو 1964",
+      "type": "صيفية",
+      "year": 1964
+    },
+    {
+      "name": "تل أبيب 1968",
+      "type": "صيفية",
+      "year": 1968
+    },
+    {
+      "name": "هايدلبرغ 1972",
+      "type": "صيفية",
+      "year": 1972
+    },
+    {
+      "name": "تورونتو 1976",
+      "type": "صيفية",
+      "year": 1976
+    },
+    {
+      "name": "آرنهم 1980",
+      "type": "صيفية",
+      "year": 1980
+    },
+    {
+      "name": "نيويورك وستوك ماندفيل 1984",
+      "type": "صيفية",
+      "year": 1984
+    },
+    {
+      "name": "سيول 1988",
+      "type": "صيفية",
+      "year": 1988
+    },
+    {
+      "name": "برشلونة 1992",
+      "type": "صيفية",
+      "year": 1992
+    },
+    {
+      "name": "أتلانتا 1996",
+      "type": "صيفية",
+      "year": 1996
+    },
+    {
+      "name": "سيدني 2000",
+      "type": "صيفية",
+      "year": 2000
+    },
+    {
+      "name": "أثينا 2004",
+      "type": "صيفية",
+      "year": 2004
+    },
+    {
+      "name": "بكين 2008",
+      "type": "صيفية",
+      "year": 2008
+    },
+    {
+      "name": "لندن 2012",
+      "type": "صيفية",
+      "year": 2012
+    },
+    {
+      "name": "ريو 2016",
+      "type": "صيفية",
+      "year": 2016
+    },
+    {
+      "name": "طوكيو 2020",
+      "type": "صيفية",
+      "year": 2020
+    },
+    {
+      "name": "باريس 2024",
+      "type": "صيفية",
+      "year": 2024
+    },
+    {
+      "name": "أورنسكولدسفيك 1976",
+      "type": "شتوية",
+      "year": 1976
+    },
+    {
+      "name": "غيلو 1980",
+      "type": "شتوية",
+      "year": 1980
+    },
+    {
+      "name": "إنسبروك 1984",
+      "type": "شتوية",
+      "year": 1984
+    },
+    {
+      "name": "إنسبروك 1988",
+      "type": "شتوية",
+      "year": 1988
+    },
+    {
+      "name": "ألبرتفيل 1992",
+      "type": "شتوية",
+      "year": 1992
+    },
+    {
+      "name": "ليلِهامر 1994",
+      "type": "شتوية",
+      "year": 1994
+    },
+    {
+      "name": "ناغانو 1998",
+      "type": "شتوية",
+      "year": 1998
+    },
+    {
+      "name": "سولت ليك سيتي 2002",
+      "type": "شتوية",
+      "year": 2002
+    },
+    {
+      "name": "تورينو 2006",
+      "type": "شتوية",
+      "year": 2006
+    },
+    {
+      "name": "فانكوفر 2010",
+      "type": "شتوية",
+      "year": 2010
+    },
+    {
+      "name": "سوتشي 2014",
+      "type": "شتوية",
+      "year": 2014
+    },
+    {
+      "name": "بيونغ تشانغ 2018",
+      "type": "شتوية",
+      "year": 2018
+    },
+    {
+      "name": "بكين 2022",
+      "type": "شتوية",
+      "year": 2022
+    },
+    {
+      "name": "ميلانو كورتينا 2026",
+      "type": "شتوية",
+      "year": 2026
+    }
+  ],
+  "arabCountries": [
+    "الجزائر",
+    "البحرين",
+    "جزر القمر",
+    "جيبوتي",
+    "مصر",
+    "العراق",
+    "الأردن",
+    "الكويت",
+    "لبنان",
+    "ليبيا",
+    "موريتانيا",
+    "المغرب",
+    "عمان",
+    "فلسطين",
+    "قطر",
+    "السعودية",
+    "الصومال",
+    "السودان",
+    "سوريا",
+    "تونس",
+    "الإمارات",
+    "اليمن"
   ]
 }
