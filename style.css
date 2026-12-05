@@ -53,3 +53,25 @@ nav a{display:inline-flex;align-items:center;min-height:44px}.skip:focus{z-index
 
 /* LA28 introduction */
 .about-la28{background:var(--paper);color:var(--ink);border:1px solid var(--border);border-block-start:4px solid #087b45;border-radius:16px;padding:clamp(18px,3vw,32px);box-shadow:0 6px 20px #10283e0b}.about-la28-head{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:center}.about-la28-logo{background:#fff;border-radius:12px;display:grid;place-items:center;padding:16px;min-height:160px}.about-la28-logo img{max-width:100%;height:auto;object-fit:contain}.about-la28 h2{margin:6px 0;font-size:clamp(1.45rem,3vw,2rem);line-height:1.6}.about-la28-date{font-weight:800;color:var(--accent);margin:5px 0 12px}.about-la28-head p{margin-block:8px}.about-la28-goals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}.about-la28-goals article{padding:18px;border:1px solid var(--border);border-radius:10px;background:var(--paper)}.about-la28-goals b,.about-la28-goals svg{color:var(--accent);font-size:1.8rem;font-weight:900;display:block;height:36px;width:auto;max-width:44px;line-height:1.2}.about-la28-goals b{max-width:none;direction:ltr;text-align:right}.about-la28-goals h3{margin:8px 0 4px;font-size:1.1rem}.about-la28-goals p{margin:0;font-size:.94rem}.about-la28-source{font-size:.84rem;margin:18px 0 0}.about-la28-source a{text-decoration:underline}.high .about-la28{box-shadow:none;border-color:white}.high .about-la28-logo{background:white}@media(max-width:700px){.about-la28{margin:20px 12px}.about-la28-head{grid-template-columns:1fr;gap:12px}.about-la28-logo{justify-self:center;min-height:0;padding:12px}.about-la28-logo img{width:78px}.about-la28-goals{grid-template-columns:1fr}}@media print{.about-la28{box-shadow:none}.about-la28-goals article{break-inside:avoid}}
+
+/* Desktop navigation: compact brand/access row and full-width navigation rail */
+@media(min-width:1001px) and (min-resolution:0.001dppx){
+body>header:has(>#main-nav){display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"brand spacer access" "navigation navigation navigation";align-items:center;column-gap:20px;row-gap:0;padding:8px max(3%,calc((100% - 1440px)/2)) 0;background:#fff;color:#10283e;border-bottom:1px solid #dce6ee;box-shadow:0 5px 18px #10283e0d}
+body>header>.brand{grid-area:brand;display:flex;flex-direction:row;align-items:center;gap:12px;justify-self:start;padding:0;margin:0}
+body>header>.brand .brand-logo{width:60px;height:60px;margin:0}
+body>header>.brand span[dir=ltr]{font-size:.72rem;letter-spacing:.13em;margin:0;color:#087b45;font-weight:800}
+body>header>.access-tools{grid-area:access;justify-self:end;align-self:center;margin:0;padding:3px;border-radius:9px}
+body>header>.access-tools button{min-height:44px;padding:5px 10px}
+body>header>#main-nav{grid-area:navigation;display:flex;align-items:stretch;justify-content:space-between;flex-wrap:nowrap;gap:2px;min-width:0;width:100%;border-top:1px solid #e6edf3;margin-top:7px;padding:0}
+body>header>#main-nav>a{display:flex;align-items:center;justify-content:center;position:relative;flex:1 0 auto;min-height:46px;padding:8px clamp(4px,.65vw,12px);font-size:clamp(.76rem,.98vw,.93rem);line-height:1.45;white-space:nowrap;text-decoration:none;color:#174e7d;font-weight:700;border-bottom:3px solid transparent;transition:background .15s,color .15s}
+body>header>#main-nav>a:hover,body>header>#main-nav>a[aria-current=page]{background:#eaf3fb;color:#10283e;border-bottom-color:#087b45}
+body>header>#main-nav>a:focus-visible{outline-offset:-4px}
+body.high>header:has(>#main-nav){background:#000;color:white;border-color:white}
+body.high>header>#main-nav{border-color:white}
+body.high>header>#main-nav>a,body.high>header>.brand span[dir=ltr]{color:white}
+body.high>header>#main-nav>a:hover,body.high>header>#main-nav>a[aria-current=page]{background:#ffdf00;color:black;border-color:#ffdf00}
+html.large-text body>header>#main-nav{flex-wrap:wrap;justify-content:start}
+html.large-text body>header>#main-nav>a{font-size:1.05rem;white-space:normal}
+}
+@media(min-width:1001px) and (max-width:1199px){body>header:has(>#main-nav){padding-inline:16px}body>header>#main-nav{flex-wrap:wrap;justify-content:center}body>header>#main-nav>a{flex:0 0 auto;font-size:.85rem;padding-inline:9px}}
+@media print{body>header:has(>#main-nav){display:none!important}}
