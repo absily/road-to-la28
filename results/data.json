@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "reviewed": "2026-12-05",
   "coverage": "partial",
   "source": "https://www.paralympic.org/paralympic-games-results",
@@ -3818,6 +3818,366 @@
       "date": "2024-09-23",
       "eventsTotal": 20,
       "eventsImported": 20
+    }
+  ],
+  "parisSports": [
+    {
+      "name": "القوس والسهم",
+      "slug": "archery",
+      "source": "https://www.paralympic.org/paris-2024/results/archery",
+      "status": "منصات التتويج مدرجة"
+    },
+    {
+      "name": "ألعاب القوى",
+      "slug": "athletics",
+      "source": "https://www.paralympic.org/paris-2024/results/athletics",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "الريشة الطائرة",
+      "slug": "badminton",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/badminton",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "كرة القدم للمكفوفين",
+      "slug": "blind-football",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/blind-football",
+      "status": "منصات التتويج مدرجة"
+    },
+    {
+      "name": "البوتشيا",
+      "slug": "boccia",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia",
+      "status": "منصات التتويج مدرجة"
+    },
+    {
+      "name": "الكانوي والكاياك",
+      "slug": "canoe",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/canoe",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "الدراجات (الطريق والمضمار)",
+      "slug": "cycling",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/cycling",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "الفروسية",
+      "slug": "equestrian",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/equestrian",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "كرة الهدف",
+      "slug": "goalball",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/goalball",
+      "status": "منصات التتويج مدرجة"
+    },
+    {
+      "name": "الجودو",
+      "slug": "judo",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/judo",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "رفع الأثقال",
+      "slug": "powerlifting",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/powerlifting",
+      "status": "نتائج نهائيات مدرجة سابقاً — تحتاج تدقيقاً"
+    },
+    {
+      "name": "التجديف",
+      "slug": "rowing",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/rowing",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "الرماية",
+      "slug": "shooting",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/shooting",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "الكرة الطائرة جلوساً",
+      "slug": "volleyball-sport",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/volleyball-sport",
+      "status": "منصات التتويج مدرجة"
+    },
+    {
+      "name": "السباحة",
+      "slug": "swimming",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "تنس الطاولة",
+      "slug": "table-tennis",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/table-tennis",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "التايكوندو",
+      "slug": "taekwondo",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/taekwondo",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "الترياثلون",
+      "slug": "triathlon",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/triathlon",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "كرة السلة على الكراسي المتحركة",
+      "slug": "wheelchair-basketball",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/wheelchair-basketball",
+      "status": "منصات التتويج مدرجة"
+    },
+    {
+      "name": "المبارزة على الكراسي المتحركة",
+      "slug": "fencing",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/fencing",
+      "status": "رابط النتائج الرسمي فقط"
+    },
+    {
+      "name": "الرجبي على الكراسي المتحركة",
+      "slug": "wheelchair-rugby",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/wheelchair-rugby",
+      "status": "منصات التتويج مدرجة"
+    },
+    {
+      "name": "التنس على الكراسي المتحركة",
+      "slug": "wheelchair-tennis",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/wheelchair-tennis",
+      "status": "رابط النتائج الرسمي فقط"
+    }
+  ],
+  "podiums": [
+    {
+      "sport": "كرة القدم للمكفوفين",
+      "event": "الرجال",
+      "gold": "فرنسا",
+      "silver": "الأرجنتين",
+      "bronze": "البرازيل",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/blind-football"
+    },
+    {
+      "sport": "كرة الهدف",
+      "event": "الرجال",
+      "gold": "اليابان",
+      "silver": "أوكرانيا",
+      "bronze": "البرازيل",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/goalball"
+    },
+    {
+      "sport": "كرة الهدف",
+      "event": "السيدات",
+      "gold": "تركيا",
+      "silver": "إسرائيل",
+      "bronze": "الصين",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/goalball"
+    },
+    {
+      "sport": "الكرة الطائرة جلوساً",
+      "event": "الرجال",
+      "gold": "إيران",
+      "silver": "البوسنة والهرسك",
+      "bronze": "مصر",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/volleyball-sport"
+    },
+    {
+      "sport": "الكرة الطائرة جلوساً",
+      "event": "السيدات",
+      "gold": "الولايات المتحدة",
+      "silver": "الصين",
+      "bronze": "كندا",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/volleyball-sport"
+    },
+    {
+      "sport": "كرة السلة على الكراسي المتحركة",
+      "event": "الرجال",
+      "gold": "الولايات المتحدة",
+      "silver": "بريطانيا",
+      "bronze": "ألمانيا",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/wheelchair-basketball"
+    },
+    {
+      "sport": "كرة السلة على الكراسي المتحركة",
+      "event": "السيدات",
+      "gold": "هولندا",
+      "silver": "الولايات المتحدة",
+      "bronze": "الصين",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/wheelchair-basketball"
+    },
+    {
+      "sport": "الرجبي على الكراسي المتحركة",
+      "event": "مختلط",
+      "gold": "اليابان",
+      "silver": "الولايات المتحدة",
+      "bronze": "أستراليا",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/wheelchair-rugby"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "فردي رجال BC1",
+      "gold": "John Loung",
+      "silver": "Sungjoon Jung",
+      "bronze": "Muhamad Syafa",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "فردي رجال BC2",
+      "gold": "Worawut Saengampa",
+      "silver": "Muhammad Bintang Herlangga",
+      "bronze": "Watcharaphon Vongsa",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "فردي رجال BC3",
+      "gold": "Ho Won Jeong",
+      "silver": "Daniel Michel",
+      "bronze": "Grigorios Polychronidis",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "فردي رجال BC4",
+      "gold": "Stephen McGuire",
+      "silver": "Edilson Chica Chica",
+      "bronze": "Artem Kolinko",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "فردي سيدات BC1",
+      "gold": "Aurelie Aubert",
+      "silver": "Yee Ting Jeralyn Tan",
+      "bronze": "Hiromi Endo",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "فردي سيدات BC2",
+      "gold": "Cristina Goncalves",
+      "silver": "So Yeong Jeong",
+      "bronze": "Gischa Zayana",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "فردي سيدات BC3",
+      "gold": "Yuen Kei Ho",
+      "silver": "Jamieson Leeson",
+      "bronze": "Sunhee Kang",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "فردي سيدات BC4",
+      "gold": "Ximei Lin",
+      "silver": "Yuen Cheung",
+      "bronze": "Leidy Chica Chica",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "زوجي مختلط BC3",
+      "gold": "هونغ كونغ، الصين",
+      "silver": "كوريا الجنوبية",
+      "bronze": "الأرجنتين",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "زوجي مختلط BC4",
+      "gold": "كولومبيا",
+      "silver": "هونغ كونغ، الصين",
+      "bronze": "تايلاند",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "البوتشيا",
+      "event": "فرق مختلطة BC1–BC2",
+      "gold": "الصين",
+      "silver": "إندونيسيا",
+      "bronze": "اليابان",
+      "source": "https://www.paralympic.org/paris-2024-paralympic-games/results/boccia"
+    },
+    {
+      "sport": "القوس والسهم",
+      "event": "فردي رجال W1",
+      "gold": "Jason Tabansky",
+      "silver": "Guifei Han",
+      "bronze": "Tianxin Zhang",
+      "source": "https://www.paralympic.org/paris-2024/results/archery"
+    },
+    {
+      "sport": "القوس والسهم",
+      "event": "فردي رجال قوس مركب مفتوح",
+      "gold": "Matt Stutzman",
+      "silver": "Xinliang Ai",
+      "bronze": "Zihao He",
+      "source": "https://www.paralympic.org/paris-2024/results/archery"
+    },
+    {
+      "sport": "القوس والسهم",
+      "event": "فردي رجال قوس منحني مفتوح",
+      "gold": "Harvinder Singh",
+      "silver": "Lukasz Ciszek",
+      "bronze": "Mohammad Reza Arab Ameri",
+      "source": "https://www.paralympic.org/paris-2024/results/archery"
+    },
+    {
+      "sport": "القوس والسهم",
+      "event": "فردي سيدات W1",
+      "gold": "Minyi Chen",
+      "silver": "Sarka Musilova",
+      "bronze": "Tereza Brandtlova",
+      "source": "https://www.paralympic.org/paris-2024/results/archery"
+    },
+    {
+      "sport": "القوس والسهم",
+      "event": "فردي سيدات قوس مركب مفتوح",
+      "gold": "Oznur Cure",
+      "silver": "Fatemeh Hemmati",
+      "bronze": "Jodie Grinham",
+      "source": "https://www.paralympic.org/paris-2024/results/archery"
+    },
+    {
+      "sport": "القوس والسهم",
+      "event": "فردي سيدات قوس منحني مفتوح",
+      "gold": "Chunyan Wu",
+      "silver": "Yang Wu",
+      "bronze": "Elisabetta Mijno",
+      "source": "https://www.paralympic.org/paris-2024/results/archery"
+    },
+    {
+      "sport": "القوس والسهم",
+      "event": "فرق مختلطة W1",
+      "gold": "الصين",
+      "silver": "التشيك",
+      "bronze": "إيطاليا",
+      "source": "https://www.paralympic.org/paris-2024/results/archery"
+    },
+    {
+      "sport": "القوس والسهم",
+      "event": "فرق مختلطة قوس مركب مفتوح",
+      "gold": "بريطانيا",
+      "silver": "إيران",
+      "bronze": "الهند",
+      "source": "https://www.paralympic.org/paris-2024/results/archery"
+    },
+    {
+      "sport": "القوس والسهم",
+      "event": "فرق مختلطة قوس منحني مفتوح",
+      "gold": "إيطاليا",
+      "silver": "تركيا",
+      "bronze": "سلوفينيا",
+      "source": "https://www.paralympic.org/paris-2024/results/archery"
     }
   ]
 }
